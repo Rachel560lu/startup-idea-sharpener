@@ -1,0 +1,16 @@
+{
+  "slug": "<slug>",
+  "name": "<name>",
+  "status": "needs-evidence",
+  "current_shape": "",
+  "original_belief": "",
+  "riskiest_assumption": "",
+  "next_action": "",
+  "updated": "YYYY-MM-DD",
+  "research": {
+    "evidence": "research/<slug>/evidence.md",
+    "alternatives": "research/<slug>/alternatives.md",
+    "market": "research/<slug>/market.md",
+    "pivots": "research/<slug>/pivots.md"
+  }
+}

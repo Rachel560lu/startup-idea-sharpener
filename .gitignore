@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Claude Code local config and session state
+.claude/
+
+# Personal idea logs and research (private content; repo ships templates only)
+ideas/*.md
+ideas/*.json
+research/*
+!research/README.md
+
+# Local notes
+*.local.md
+
+# Cursor local config
+.cursorrules

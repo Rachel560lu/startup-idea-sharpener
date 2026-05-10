@@ -1,0 +1,16 @@
+{
+  "slug": "ai-startup-onboarding-agent",
+  "name": "AI Startup Onboarding Agent",
+  "status": "kill-test-ready",
+  "current_shape": "A role-specific engineering ramp copilot for actively hiring startups that answers new-hire questions from curated docs, selected Slack decisions, and codebase context with citations and owner escalation.",
+  "original_belief": "Build an AI onboarding agent for startups that reads internal docs, Slack history, and codebase context to help new hires ramp up faster.",
+  "riskiest_assumption": "Startups will grant enough access to internal docs, Slack context, and codebase context for the agent to be useful before they see strong proof of value.",
+  "next_action": "Write the 20-question engineering onboarding benchmark and ask 10 founders/engineering managers for a sanitized source-pack pilot.",
+  "updated": "2026-05-10",
+  "research": {
+    "evidence": "research/ai-startup-onboarding-agent/evidence.md",
+    "alternatives": "research/ai-startup-onboarding-agent/alternatives.md",
+    "market": "research/ai-startup-onboarding-agent/market.md",
+    "pivots": "research/ai-startup-onboarding-agent/pivots.md"
+  }
+}
